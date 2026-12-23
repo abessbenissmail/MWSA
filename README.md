@@ -9,6 +9,7 @@ This repository adds usage examples to the senses. The original content (senses,
 | Path | Content |
 |---|---|
 | `mwsa_examples.ipynb` | the whole pipeline |
+| `run.sh` | runs it |
 | `data/original/` | the original dataset `EN_NUIG_MWSA_1.json`, unchanged, with its licence |
 | `output/EN_NUIG_MWSA_1_examples.json` | **the final file** |
 | `output/known_examples.jsonl.gz` | sentences whose sense is known |
@@ -65,12 +66,13 @@ Each sense keeps its original fields and gets up to four new ones:
 Python 3.10 or later, about 20 GB of free GPU memory, and about 75 GB of disk space (62 GB for the LLM).
 
 ```bash
-pip install -r requirements.txt
-MWSA_QUICK=1 jupyter nbconvert --to notebook --execute mwsa_examples.ipynb --output-dir work_quick   # trial, 8 entries
-jupyter nbconvert --to notebook --execute mwsa_examples.ipynb --output-dir work                      # full run
+python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+bash run.sh trial    # 8 entries, to check that everything works
+bash run.sh full     # the whole dataset
+bash run.sh log      # progress
 ```
 
-All resources are downloaded by the notebook. An interrupted run continues from the steps saved in `work/`.
+All resources are downloaded by the notebook. A copy of the notebook with its outputs is saved in `work/` during the run. An interrupted run continues from the steps saved there.
 
 ## Sources and licences
 
