@@ -1,0 +1,8 @@
+torch>=2.6
+transformers>=5.27
+accelerate
+bitsandbytes
+datasets
+nltk>=3.9
+pandas
+jupyter

@@ -1,0 +1,7 @@
+data/raw/
+work/
+work_quick/
+output_quick/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
