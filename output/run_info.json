@@ -1,0 +1,112 @@
+{
+ "python": "3.14.4",
+ "libraries": {
+  "nltk": "3.10.4",
+  "torch": "2.16.0",
+  "transformers": "5.27.1",
+  "datasets": "5.2.0"
+ },
+ "settings": {
+  "QUICK": false,
+  "MWSA_COMMIT": "deee9c6b012318cc7026718a317b36d45534d13e",
+  "DATASET_URL": "https://raw.githubusercontent.com/elexis-eu/MWSA/deee9c6b012318cc7026718a317b36d45534d13e/JSON/EN_NUIG_MWSA_1.json",
+  "URLS": {
+   "webster.txt": "https://www.gutenberg.org/ebooks/29765.txt.utf-8",
+   "oewn2025.xml.gz": "https://en-word.net/static/english-wordnet-2025.xml.gz",
+   "ili-map-pwn30.tab": "https://raw.githubusercontent.com/globalwordnet/cili/master/ili-map-pwn30.tab",
+   "omw-it.tar.xz": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-it-2.0.tar.xz",
+   "dannet.xml.gz": "https://github.com/kuhumcst/DanNet/releases/download/v2026-10-02/dannet-wn-lmf.xml.gz",
+   "plwordnet45.zip": "https://clarin-pl.eu/server/api/core/bitstreams/3942df5b-b471-4d10-9a46-d5ad877bad1e/content",
+   "ufsac.tar.xz": "https://drive.usercontent.google.com/download?id=1kwBMIDBTf6heRno9bdLvF-DahSLHIZyV&export=download&confirm=t",
+   "oanc.zip": "https://github.com/nancyide/anc-website/releases/download/datasets-2026-09-25/OANC_GrAF.zip",
+   "glossbert.zip": "https://drive.usercontent.google.com/download?id=1iq_h3zLTflraEU_7tVLnPcVQTeyGDNKE&export=download&confirm=t"
+  },
+  "HF": {
+   "PG-19": [
+    "emozilla/pg19",
+    null,
+    "d2f3c93e25bc848bd62bec2aa27a6bec14f4faf4"
+   ],
+   "Wikipedia": [
+    "wikimedia/wikipedia",
+    "20231101.en",
+    "b04c8d1ceb2f5cd4588862100d08de323dccfbaa"
+   ],
+   "FineWeb": [
+    "HuggingFaceFW/fineweb",
+    "sample-10BT",
+    "9bb295ddab0e05d785b879661af7260fed5140fc"
+   ]
+  },
+  "MAX_TAGGED": 10,
+  "UFSAC_SKIP": [
+   "semcor",
+   "omsti",
+   "trainomatic",
+   "raganato_all"
+  ],
+  "CORPORA": [
+   "PG-19",
+   "Wikipedia",
+   "FineWeb",
+   "OANC",
+   "NLTK Gutenberg"
+  ],
+  "DOCUMENTS": {
+   "PG-19": 10000,
+   "Wikipedia": 50000,
+   "FineWeb": 100000,
+   "OANC": 1000000000,
+   "NLTK Gutenberg": 1000000000
+  },
+  "MAX_PER_WORD": {
+   "PG-19": 100,
+   "Wikipedia": 30,
+   "FineWeb": 30,
+   "OANC": 30,
+   "NLTK Gutenberg": 30
+  },
+  "MAX_PER_DOCUMENT": 2,
+  "MIN_WORDS": 6,
+  "MAX_WORDS": 60,
+  "SEED": 13,
+  "MAX_CONTEXT_WORDS": 40,
+  "MAX_TO_OTHER": 10,
+  "BAR_KNOWN": 0.9,
+  "BAR_CORPUS": 0.99,
+  "CORPUS_MIN_FIT": 0.5,
+  "ONE_SENSE_MIN_FIT": 0.0,
+  "MAX_PREDICTED": 20,
+  "LLM": "google/gemma-4-31B-it",
+  "LLM_REVISION": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "LLM_BATCH": 8,
+  "OWN_MIN_FIT": 0.0,
+  "MAX_FOREIGN": 10,
+  "KEEP_GENERATED": 3,
+  "ASK_GENERATED": 5,
+  "GENERATION_ROUNDS": 3,
+  "WN_POS": {
+   "noun": "n",
+   "verb": "v",
+   "adjective": "as",
+   "adverb": "r"
+  },
+  "NOT_AUTHORS": [
+   "See ",
+   "Cf. ",
+   "Obs.",
+   "Note"
+  ],
+  "SHORT_POS": {
+   "n": "noun",
+   "v": "verb",
+   "a": "adjective",
+   "adv": "adverb"
+  },
+  "MARK_A": "\u0001",
+  "MARK_B": "\u0002",
+  "SQL_VALUE": "(NULL|-?[\\d.]+|'(?:[^'\\\\]|\\\\.|'')*')",
+  "TRANSLATE": "Translate this {language} text into natural, fluent English. Keep the meaning exactly.\nAnswer with the translation only.\n\n{text}",
+  "GENERATE": "You write example sentences for a dictionary.\n\nWord: {word} ({pos})\nMeaning: {definition}\n{others}\nWrite {n} different sentences that use the word \"{word}\" as {article} {pos} with exactly this meaning.\n- Each sentence has 8 to 25 words and sounds natural.\n- The sentence makes the meaning clear, but does not repeat the definition.\n- The word may be inflected.\nAnswer with the {n} sentences only, one per line, without numbers."
+ }
+}

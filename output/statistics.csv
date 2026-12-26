@@ -1,0 +1,38 @@
+dictionary,examples,source,senses,sentences
+WordNet,all senses,,2290,
+WordNet,known examples,all,1318,6852
+WordNet,known examples,UFSAC,604,2911
+WordNet,known examples,SemCor,738,2866
+WordNet,known examples,WordNet,851,1061
+WordNet,known examples,OEWN 2025,13,14
+WordNet,predicted examples,all,389,4195
+WordNet,predicted examples,PG-19,291,1512
+WordNet,predicted examples,Wikipedia,253,888
+WordNet,predicted examples,FineWeb,234,800
+WordNet,predicted examples,OANC,210,677
+WordNet,predicted examples,NLTK Gutenberg,76,164
+WordNet,predicted examples,Webster 1913,103,154
+WordNet,translated examples,all,131,216
+WordNet,translated examples,plWordNet 4.5,78,128
+WordNet,translated examples,DanNet,57,73
+WordNet,translated examples,MultiWordNet,13,15
+WordNet,generated examples,all,748,2161
+WordNet,generated examples,generated,748,2161
+WordNet,none,,97,
+Webster 1913,all senses,,1499,
+Webster 1913,known examples,all,570,932
+Webster 1913,known examples,Webster 1913,570,932
+Webster 1913,predicted examples,all,549,7097
+Webster 1913,predicted examples,PG-19,418,2788
+Webster 1913,predicted examples,FineWeb,312,1063
+Webster 1913,predicted examples,Wikipedia,297,992
+Webster 1913,predicted examples,OANC,284,866
+Webster 1913,predicted examples,SemCor,224,586
+Webster 1913,predicted examples,UFSAC,147,309
+Webster 1913,predicted examples,WordNet,169,259
+Webster 1913,predicted examples,NLTK Gutenberg,113,232
+Webster 1913,predicted examples,OEWN 2025,2,2
+Webster 1913,translated examples,all,0,0
+Webster 1913,generated examples,all,499,1409
+Webster 1913,generated examples,generated,499,1409
+Webster 1913,none,,71,
